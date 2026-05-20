@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pomodoro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Phase label -->
+    <div class="phase-label" id="phaseLabel">专注</div>
+
+    <!-- Circular timer -->
+    <div class="timer-ring-container">
+      <svg class="timer-ring" viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="90" />
+        <circle class="ring-progress" id="ringProgress" cx="100" cy="100" r="90" />
+      </svg>
+      <div class="timer-text" id="timerText">25:00</div>
+    </div>
+
+    <!-- Session counter -->
+    <div class="session-counter" id="sessionCounter">完成: 0 个番茄</div>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="btn btn-primary" id="btnStart">开始</button>
+      <button class="btn btn-secondary" id="btnReset">重置</button>
+    </div>
+
+    <!-- Minimize button -->
+    <button class="btn-minimize" id="btnMinimize" title="最小化到托盘">—</button>
+  </div>
+
+  <script src="timer.js"></script>
+</body>
+</html>

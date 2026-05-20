@@ -1,0 +1,17 @@
+{
+  "name": "first-cc",
+  "version": "1.0.0",
+  "description": "Pomodoro Timer - Desktop番茄时钟",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^42.1.0"
+  }
+}
